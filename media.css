@@ -1,0 +1,81 @@
+@media screen and (max-width: 760px) {
+    .nanvbar >li{
+        display: none;
+    }
+    .nanvbar img{
+        margin: auto !important; 
+        margin-top: 30px !important;
+        border-bottom: 2px solid rgb(172, 171, 171);;
+        /* margin-left: 200px; */
+        scale: 1.1;
+    }
+    #dark-mode-logo{
+        display: none;
+    }
+    .main-section img{
+        width: 700px;
+        margin-left: 22px;
+        margin-top: 20px;
+    }
+    #heading-1{
+        font-size: 30px;
+        width: 300px;
+        margin: 20px 20px 0 auto;
+        margin-left: 250px;
+    }
+    .cards{
+        margin-left: 100px;
+        width: 550px;
+    }
+    .sufiyan, .Jaffar {
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       width: 90%;
+       margin: 20px auto;
+       height: auto;
+       padding: 20px;
+    }
+    .sufiyan img,
+    .Jaffar img {
+       position: relative;
+       width: 150px;
+       height: 150px;
+       margin: 0 auto 20px auto;
+    }
+    #card-sufiyan-heading {
+       text-align: center;
+       margin: 10px 0;
+       font-size: 24px;
+    }
+    #sufiyan-para-1 {
+      padding-bottom: 20px;
+      margin: 0 10px;
+      width: 100%;
+      font-size: 14px;
+      text-align: center;
+      line-height: 1.5;
+    }
+    .cards{
+      margin-top: 100px;
+    }
+    .container-fluid{
+        width: 500px !important;
+        position: relative !important;
+        margin-left: 130px !important;        
+    }
+    .box1{
+        height: 250px !important;
+    }
+    .footer{
+        width: 800px !important;
+        display: flex;
+        flex-direction: column;
+    }
+    .contact-us{
+        display: none;
+    }
+    .policy{
+        justify-content: center  !important;
+    }
+}
